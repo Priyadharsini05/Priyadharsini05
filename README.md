@@ -1,4 +1,5 @@
 **About Me**
+
 I am Priyadharsini M, a 2026 B.Tech graduate in Computer Science and Engineering (Artificial Intelligence and Data Analytics) from Sri Ramachandra University, with a CGPA of 9.48/10.
 
 My interests lie in Data Science, Artificial Intelligence, Machine Learning and Software Development. Through four technical internships and various independent and academic projects, I have gained hands-on experience in data analysis, model development, deep learning, database programming, API integration and application development.
